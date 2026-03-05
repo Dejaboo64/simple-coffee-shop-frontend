@@ -1,0 +1,240 @@
+body {
+background-color: #E4C9A0;
+margin: 0;
+
+}
+
+.title {
+color: #4A342E;
+margin: 0;
+padding: 5px 15px;
+background-color: #C08457;
+
+}
+
+.title h2 {
+font-size: 40px;
+margin: 0;
+line-height: 1.5;
+
+}
+
+.title h4 {
+font-size: 15px;
+margin: 0;
+
+
+
+}
+
+.slogan {
+
+font-size: 50px;
+font-weight: bold;
+text-align: center;
+margin: 0;
+padding: 60px 20px;
+background-image: url(image/coffee.jpg);
+background-size: cover;
+background-position: center;
+}
+
+.slogan .description {
+margin-bottom: 50px;
+line-height: 2px;
+color: black;
+}
+
+.slogan .cta{
+font-size: 20px;
+color: #C08457;
+cursor: pointer;
+}
+
+.cards {
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+margin: 50px 0;
+
+
+}
+
+.card {
+background-color: #FFFFFF;
+border-radius: 12px;
+width: 250px;
+text-align: center;
+overflow: hidden;
+transition: transform 0.3s;
+
+}
+
+.card:hover {
+transform: translateY(-5px);
+
+}
+
+.card img {
+width: 100%;
+aspect-ratio: 1/1;
+object-fit: cover;
+display: block;
+
+
+}
+
+.card h3 {
+margin: 10px 0 5px 0 ;
+color: #4A342E;
+font-size: 20px;
+
+
+}
+
+.card p {
+margin: 0 15px 15px 15px;
+font-size: 16px;
+color: #555;
+line-height: 1.4;
+}
+
+.more {
+display: block;
+width: max-content;
+color: #C08457;
+border-color: #C08457;
+padding: 13px 35px;
+margin: auto;
+background: none;
+font-weight: bold;
+cursor: pointer;
+}
+
+.about {
+font-size: 30px;
+color: #4A342E;
+padding-left: 20px;
+padding-bottom: 20px;
+margin: 0;
+}
+
+.about-container {
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 40px;
+padding: 20px;
+perspective: 1000px;
+}
+
+.about-item {
+width: 450px; /* Set a fixed width to make them smaller */
+height: 500px; /* Set a fixed height */
+padding: 20px;
+margin-left: -60px;
+color: white;
+position: relative;
+background-size: cover;
+background-position: center;
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+border-radius: 10px;
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+transition: transform 0.3s ease;
+overflow: hidden;
+}
+
+.item-one {
+background-image: url('image/coffeebeans.jpg');
+clip-path: polygon(0% 0, 100% 0, 95% 100%, 0 100%);
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.item-two {
+background-image: url('image/latenight.jpg');
+clip-path: polygon(5% 0, 100% 0, 95% 100%, 0 100%);
+align-items: center;
+align-items: center;
+justify-content: center;
+}
+
+.item-three {
+background-image: url('image/comfort.jpg');
+clip-path: polygon(5% 0, 100% 0, 100% 100%, 0 100%);
+align-items: center;
+align-items: center;
+justify-content: center;
+}
+
+.item-one h3 {
+font-size: 35px;
+}
+
+.item-one p {
+font-size: 25px;
+margin: 0;
+}
+
+.item-two h3 {
+font-size: 35px;
+}
+
+.item-two p {
+font-size: 25px;
+margin: 0;
+}
+
+.item-three h3 {
+font-size: 35px;
+}
+
+.item-three p {
+font-size: 25px;
+margin: 0;
+}
+
+.footer {
+background-color: #E7DACB;
+padding: 40px 20px;
+display: flex;
+flex-wrap: wrap;
+}
+
+.contact, .location, .work {
+width: 33%;
+}
+
+.contact {
+    text-align: left;
+}
+
+.location {
+text-align: center;
+}
+
+.work {
+text-align: right;
+}
+
+.copyright {
+width: 100%;
+text-align: center;
+margin-top: 30px;
+font-size: 13px;
+opacity: 0.8;
+}
+
+.contact h3 {
+font-size: 23px;
+}
+
+.contact ul {
+font-size: 15px;
+}
+
+
